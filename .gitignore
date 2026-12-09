@@ -1,0 +1,33 @@
+# Windows / macOS 系统文件
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器和 IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 日志、缓存与临时文件
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.cache/
+logs/
+tmp/
+temp/
+
+# 视频软件生成的缓存
+Media Cache/
+Media Cache Files/
+Peak Files/
+Adobe Premiere Pro Preview Files/
+CacheClip/
